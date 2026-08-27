@@ -1,0 +1,13 @@
+LICENSE
+README.md
+pyproject.toml
+src/solarsight/__init__.py
+src/solarsight/features.py
+src/solarsight/generate_data.py
+src/solarsight/predict.py
+src/solarsight/train.py
+src/solarsight.egg-info/PKG-INFO
+src/solarsight.egg-info/SOURCES.txt
+src/solarsight.egg-info/dependency_links.txt
+src/solarsight.egg-info/top_level.txt
+tests/test_project.py
